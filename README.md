@@ -74,7 +74,7 @@ Power, ground and speaker wires are routed through the vehicle and drawn in 3D.
 - Dimpling, coil heat, wall flex and car shake are estimates, and the app labels them
 
 # Built with
-TypeScript, React, Three.js. Code written with Fable 5.2, models made and refined by me and Fable 5.2.
+TypeScript, React, Three.js. Physics module written with Fable 5.2, subwoofer and amp models made and refined by me and Fable 5.2.
 Over 3,000 automated tests on the calculations.
 
 © 2026 Impact Pulse LLC. All rights reserved.
