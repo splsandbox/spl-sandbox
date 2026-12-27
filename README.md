@@ -3,11 +3,6 @@
 
 https://spl-sandbox.pages.dev
 
-<img width="1279" height="740" alt="image" src="https://github.com/user-attachments/assets/9aa5eb46-aaff-4d79-8b78-6eb15af03f85" />
-<img width="1279" height="737" alt="image" src="https://github.com/user-attachments/assets/a62a63df-5d3e-4e2d-aa1a-993b0f7f89e2" />
-<img width="1277" height="742" alt="image" src="https://github.com/user-attachments/assets/13a740b1-7daf-4b91-a5ca-cdd7f7eca339" />
-<img width="1280" height="743" alt="image" src="https://github.com/user-attachments/assets/ba5536c7-fbc2-4b90-b26c-f9eb4d5b770c" />
-
 # Features
 
 ## Cone and suspension physics
@@ -76,6 +71,13 @@ Power, ground and speaker wires are routed through the vehicle and drawn in 3D.
 # Built with
 TypeScript, React, Three.js. Physics module written with Fable 5.2, subwoofer and amp models made and refined by me and Fable 5.2.
 Over 3,000 automated tests on the calculations.
+
+Some of my little creations:
+
+<img width="1279" height="740" alt="image" src="https://github.com/user-attachments/assets/9aa5eb46-aaff-4d79-8b78-6eb15af03f85" />
+<img width="1279" height="737" alt="image" src="https://github.com/user-attachments/assets/a62a63df-5d3e-4e2d-aa1a-993b0f7f89e2" />
+<img width="1277" height="742" alt="image" src="https://github.com/user-attachments/assets/13a740b1-7daf-4b91-a5ca-cdd7f7eca339" />
+<img width="1280" height="743" alt="image" src="https://github.com/user-attachments/assets/ba5536c7-fbc2-4b90-b26c-f9eb4d5b770c" />
 
 © 2026 Impact Pulse LLC. All rights reserved.
 Not affiliated with any brand listed.
